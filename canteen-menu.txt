@@ -5,3 +5,4 @@ Tea - 10
 Sandwich - 30
 Coffee - 15
 Burger - 50
+Cold Coffee - 30
