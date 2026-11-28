@@ -1,0 +1,7 @@
+Campus Canteen Menu
+
+Samosa - 20
+Tea - 10
+Sandwich - 30
+Coffee - 15
+Burger - 50
